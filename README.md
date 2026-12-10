@@ -163,7 +163,7 @@ calcMSISCE('./examples/sub_001.mat')
 | `TimeIndices` | Time samples to analyze | `[]` (all samples) |
 | `FrequencyRange` | Target frequencies (Hz) | `1:47` |
 | `Threshold` | Phase-difference threshold (radians). Positive scalar in radians. A channel pair is classified as synchronized when the absolute wrapped phase difference is strictly smaller than this value. | `1.2` |
-| `WaveletCycles` | Wavelet cycle parameter passed to `izmy_gbweeg` | `1` |
+| `WaveletCycles` | Wavelet cycle parameter passed to `izmy_gbweeg` | `3` |
 | `UseParallel` | Use `parfor` if available | `false` |
 | `Verbose` | Print progress messages | `true` |
 
